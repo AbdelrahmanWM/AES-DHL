@@ -1,0 +1,42 @@
+# Quartus build artifacts
+**/db/
+**/incremental_db/
+**/output_files/
+**/*.rpt
+**/*.smsg
+**/*.chg
+**/*.eqn
+**/*.pin
+**/*.summary
+**/*.bak
+**/*.cmp
+**/*.done
+**/*.qws
+**/*.qdf
+**/*.qdb
+**/*.sld
+**/*.jdi
+**/*.pof
+**/*.sof
+**/*.jic
+**/*.log
+New folder
+
+# Simulation artifacts
+**/work/
+**/*.wlf
+**/*.vcd
+**/*.log
+**/*.bak
+**/transcript
+**/modelsim.ini
+**/simulation/*
+**/simulation
+**/*.bak*
+**/*.bak2
+**/*.bak3
+**/*.bak4
+**/*.bak5
+**/*.bak6
+**/*.bak7
+**/*dump.txt
