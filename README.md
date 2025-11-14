@@ -1,4 +1,4 @@
-# AES (SystemVerilog) — FPGA Implementation
+# AES (SystemVerilog) -> FPGA Implementation
 
 Project built: May 2022
 
